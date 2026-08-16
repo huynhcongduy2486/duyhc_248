@@ -1,582 +1,240 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Duy Techie</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
-<meta name="google-site-verification" content="wErmTcaUiGCmbz1OnTxh3r_1PV0my-sKx-Fq9l8RAQw" />
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-<meta property="og:url" content="https://huynhcongduy2486.github.io">
-<meta property="og:type" content="website">
-
-  <link rel="icon" href="github.jpg">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài tập ELN</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
 </head>
-    
 <body>
 
-<nav>
-    <div class="logo">HCD</div>
+    <input type="checkbox" id="nav-toggle" style="display: none;">
+    <label for="nav-toggle" class="mobile-nav-toggle"><i class="fa-solid fa-bars"></i></label>
 
-    <!-- Hamburger -->
-    <div class="menu-toggle" id="menu-toggle">
-        <span></span>
-        <span></span>
-        <span></span>
-    </div>
+    <div class="site-layout">
+        
+        <header id="header">
+            <div class="profile">
+                <img src="avatar.jpg" alt="Huỳnh Công Duy" class="rounded-circle">
+                <h1><a href="#hero">Huỳnh Công Duy</a></h1>
+                <p class="moniker">@DuyTechie</p>
+            </div>
 
-    <!-- Menu -->
-    <ul class="nav-links" id="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-    </ul>
-</nav>
+            <nav id="navbar" class="nav-menu">
+                <ul>
+                    <li><a href="#hero" class="nav-link"><i class="fa-solid fa-house"></i> <span>Trang chủ</span></a></li>
+                    <li><a href="#about" class="nav-link"><i class="fa-solid fa-user"></i> <span>Giới thiệu</span></a></li>
+                    <li><a href="#resume" class="nav-link"><i class="fa-solid fa-file-lines"></i> <span>Học vấn & Kinh nghiệm</span></a></li>
+                    <li><a href="#skills" class="nav-link"><i class="fa-solid fa-code"></i> <span>Kỹ năng</span></a></li>
+                    <li><a href="#portfolio" class="nav-link"><i class="fa-solid fa-laptop-code"></i> <span>Dự án</span></a></li>
+                    <li><a href="#contact" class="nav-link"><i class="fa-solid fa-envelope"></i> <span>Liên hệ</span></a></li>
+                    
+                    <li style="margin-top: 20px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 10px;">
+                        <a href="login.html" class="nav-link"><i class="fa-solid fa-right-to-bracket"></i> <span>Đăng nhập</span></a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
 
+        <main id="main">
 
-<!-- Script phải đặt cuối body -->
-<script>
-const toggle = document.getElementById("menu-toggle");
-const nav = document.getElementById("nav-links");
+            <section id="hero" class="page-section">
+                <div class="hero-content">
+                    <p class="greeting">Xin chào, tôi là</p>
+                    <h1>Huỳnh Công Duy</h1>
+                    
+                    <div class="student-badge">
+                        <span class="static-green">Sinh Viên UTH</span>
+                    </div>
 
-toggle.addEventListener("click", () => {
-    nav.classList.toggle("active");
-});
-</script>
-
-</body>
-</html>
-<section class="hero">
-  
-   <div class="avatar-container">
-    <img src="avatar.jpg" alt="Huỳnh Công Duy" class="avatar">
-    <div class="active-status-wrapper avatar-blinking-dot">
-      <div class="active-status-dot"></div>
-    </div>
-
-  </div>
-  <h1>Huỳnh Công Duy</h1>
-  <p class="subtitle">Web Developer | Programmer | Student</p>
-  <a href="#contact" class="btn">Get In Touch</a>
-
-</section>
-<section id="about">
-<h2>✨About Me</h2>
-  <p style="text-align: justify;"> Tôi là Huỳnh Công Duy — Sinh viên đam mê lập trình và xây dựng sản phẩm công nghệ thực tế. Với niềm yêu thích lập trình và giải quyết vấn đề, tôi tập trung xây dựng những giải pháp thực tế biến ý tưởng thành sản phẩm cụ thể.
-Tôi quan tâm đến phát triển web, thiết kế phần mềm và các hệ thống thông minh. Mục tiêu của tôi không chỉ là viết code, mà là tạo ra những trải nghiệm số có giá trị, hiện đại và hữu ích.
-Ngoài công nghệ, tôi luôn đề cao tinh thần học hỏi, kỷ luật và phát triển bản thân. Mỗi dự án tôi thực hiện là một bước tiến để trở thành một lập trình viên giỏi hơn và một phiên bản tốt hơn của chính mình.
-Tôi tin rằng thành công đến từ sự kiên trì, tò mò và không ngừng hoàn thiện mỗi ngày.</p>
-</section>
-
-<section id="experience">
-  <h2>Experience</h2>
-  <div class="card">
-    <h3>Web Developer</h3>
-    <p style="text-align: justify;">Xây dựng website và tối ưu trải nghiệm người dùng. Thiết kế, phát triển website, quản lý dự án và truyền thông. Chịu trách nhiệm toàn diện về giao diện, trải nghiệm người dùng và triển khai</p>
-  </div>
-  
-<!-- Nonprofit & Research Projects Section -->
-<div class="nonprofit-section animate-on-scroll">
-    <h3 class="subsection-title">
-        Nonprofit & Research Projects
-    </h3>
-
-    <div class="nonprofit-grid">
-
-        <!-- Project 1 -->
-        <div class="nonprofit-card">
-            <a href="https://tuhoc50.com/" target="_blank" class="nonprofit-link">
-                <img src="tuhoc50.jpg" alt="Tự học 5.0">
-                <div class="nonprofit-content">
-                    <h4>Dự án Tự học 5.0</h4>
-                    <p class="nonprofit-org">
-                        Th.S Triệu Nguyễn Huyền Trang - Học viện Ngoại giao (DAV)
-                    </p>
-                    <p>
-                        Khuyến khích thói quen tự học chủ động và hiệu quả cho học sinh, sinh viên.
+                    <p class="description">
+                        Sinh viên chuyên ngành Công nghệ Thông tin. Trường Đại Học Giao Thông Vận Tải TP.HCM (UTH). Đam mê lập trình Web, tối ưu hóa trải nghiệm người dùng và xây dựng các sản phẩm công nghệ thực tế.
                     </p>
                 </div>
-            </a>
-        </div>
 
-        <!-- Project 2 -->
-        <div class="nonprofit-card">
-            <a href="https://vanhocyeulaitudau.com/" target="_blank" class="nonprofit-link">
-                <img src="vhyltd.jpg" alt="Văn học - Yêu lại từ đầu">
-                <div class="nonprofit-content">
-                    <h4>Văn học - Yêu lại từ đầu</h4>
-                    <p class="nonprofit-org">
-                        Th.S Triệu Nguyễn Huyền Trang - Học viện Ngoại giao (DAV)
-                    </p>
-                    <p>
-                       Tham gia dự án phi lợi nhuận nhằm lan tỏa tình yêu văn học đến giới trẻ.
-                    </p>
+                <div class="hero-footer">
+                    <div class="social-links">
+                        <a href="#" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" target="_blank"><i class="fa-brands fa-github"></i></a>
+                        <a href="mailto:huynhcongduy2408@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+                    </div>
+                    <p class="copyright">&copy; 2026 Huỳnh Công Duy UTH </p>
                 </div>
-            </a>
-        </div>
+            </section>
 
-        <!-- Project 3 -->
-        <div class="nonprofit-card">
-            <a href="https://yenvan.edu.vn/" target="_blank" class="nonprofit-link">
-                <img src="logoyenvan.jpg" alt="Dự án Yên Văn">
-                <div class="nonprofit-content">
-                    <h4>Dự án Yên Văn</h4>
-                    <p class="nonprofit-org">
-                        Th.S Triệu Nguyễn Huyền Trang - Học viện Ngoại giao (DAV)
-                    </p>
-                    <p>
-                        Xây dựng phương pháp học văn sáng tạo và hiệu quả cho học sinh, sinh viên.
-                    </p>
+            <section id="about" class="page-section">
+                <div class="section-title">
+                    <h2>Giới thiệu</h2>
                 </div>
-            </a>
-        </div>
-        <!-- Project World Monitor -->
-        <div class="nonprofit-card">
-            <a href="https://worldmonitor.app/?lat=28.0000&lon=45.0000&zoom=2.50&view=mena&timeRange=7d&layers=conflicts%2Chotspots%2Csanctions%2Cweather%2Coutages%2Cnatural%2CiranAttacks"
-                target="_blank" class="nonprofit-link">
-                <img src="worldmonitor.jpg" alt="World Monitor">
-                <div class="nonprofit-content">
-                    <h4>World Monitor</h4>
-                    <p class="nonprofit-org">
-                        Interactive Global Monitoring System
-                    </p>
-                    <p>
-                        Nền tảng bản đồ tương tác hiển thị xung đột, thiên tai, trừng phạt,
-                        sự cố hạ tầng và các sự kiện toàn cầu theo thời gian thực.
-                    </p>
+                <p>
+                    Tôi là <strong>Huỳnh Công Duy</strong> — Sinh viên Trường Đại Học Giao Thông Vận Tải TP.HCM (UTH) chuyên ngành công nghệ thông tin đam mê lập trình và xây dựng sản phẩm công nghệ thực tế.
+                </p>
+                <p>
+                    Tôi tin rằng công nghệ là chìa khóa để giải quyết các bài toán thực tế, mang lại giá trị thiết thực cho cộng đồng và doanh nghiệp. Với nền tảng học tập tại Đại học Giao Thông Vận Tải TP.HCM (UTH), tôi đã có cơ hội thực chiến qua các đồ án phần mềm, xây dựng hệ thống từ khâu phân tích thiết kế mô hình đến hiện thực hóa bằng các công nghệ như HTML5, CSS3, JavaScript, ReactJS, Java và C#.
+                </p>
+            </section>
+
+            <section id="resume" class="page-section">
+                <div class="section-title">
+                    <h2>Học vấn & Kinh nghiệm</h2>
                 </div>
-            </a>
-        </div>
-        <!-- Project 4 -->
-        <div class="nonprofit-card">
-            <a href="https://truyennet.vn/to-thich-cau-hon-ca-harvard" target="_blank" class="nonprofit-link">
-                <img src="toithichcauhoncaHarvard.jpg" alt="Tớ Thích Cậu Hơn Cả Harvard">
-                <div class="nonprofit-content">
-                    <h4>Tớ Thích Cậu Hơn Cả Harvard</h4>
-                    <p class="nonprofit-org">
-                        Tác giả: Lam
-                    </p>
-                    <p>
-                        Câu chuyện thanh xuân nhẹ nhàng, trong trẻo về tình cảm tuổi học trò,
-                        những rung động đầu đời và hành trình trưởng thành.
-                    </p>
+                
+                <div class="resume-item">
+                    <img src="coffee.jpg" alt="Phát triển Website" class="resume-img">
+                    <div class="resume-content">
+                        <h4>Dự Kiến phát triển Website Coffee and Tea & Truyền thông</h4>
+                        <h5>2026 - 2027</h5>
+                        <p style="color: var(--text-light); margin-top: 5px;">Xây dựng website và tận dụng tối ưu hiệu quả trải nghiệm người dùng. Thiết kế, phát triển website, quản lý chuỗi cà phê.</p>
+                    </div>
                 </div>
-            </a>
-        </div>
-        <!-- Project Sách Đời Ngắn Đừng Ngủ Dài -->
-        <div class="nonprofit-card">
-            <a href="https://docsach24.co/e-book/doi-ngan-dung-ngu-dai-1514.html" target="_blank" class="nonprofit-link">
-                <img src="doi-ngan-dung-ngu-dai.jpg" alt="Đời Ngắn Đừng Ngủ Dài">
-                <div class="nonprofit-content">
-                    <h4>Đời Ngắn Đừng Ngủ Dài</h4>
-                    <p class="nonprofit-org">
-                        Tác giả: Robin Sharma
-                    </p>
-                    <p>
-                        Cuốn sách truyền cảm hứng sống ý nghĩa và động lực hành động, gồm 101 câu chuyện nhỏ giúp bạn sống trọn từng khoảnh khắc cuộc đời.
-                    </p>
+
+                <a href="https://yenvan.edu.vn/" target="_blank" class="resume-link-wrapper">
+                    <div class="resume-item">
+                        <img src="logoyenvan.jpg" alt="Dự án Yên Văn" class="resume-img">
+                        <div class="resume-content">
+                            <h4>Dự án Nghiên Cứu: Yên Văn</h4>
+                            <p style="color: var(--text-light); margin-top: 5px;">Tham gia nghiên cứu học thuật dưới sự hướng dẫn của Th.S Triệu Nguyễn Huyền Trang - DAV.</p>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="https://tuhoc50.com/" target="_blank" class="resume-link-wrapper">
+                    <div class="resume-item">
+                        <img src="tuhoc50.jpg" alt="Tự học 5.0" class="resume-img">
+                        <div class="resume-content">
+                            <h4>Dự án Tự học 5.0</h4>
+                            <p style="color: var(--text-light); margin-top: 5px;">Nghiên cứu và phát triển phương pháp tự học ứng dụng công nghệ số.</p>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="https://vanhocyeulaitudau.com/" target="_blank" class="resume-link-wrapper">
+                    <div class="resume-item">
+                        <img src="vhyltd.jpg" alt="Yêu lại từ đầu" class="resume-img">
+                        <div class="resume-content">
+                            <h4>Văn học - Yêu lại từ đầu</h4>
+                            <p style="color: var(--text-light); margin-top: 5px;">Dự án lan tỏa văn hóa đọc và làm mới các tác phẩm văn học.</p>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="https://worldmonitor.app/?lat=28.0000&lon=45.0000&zoom=2.50&view=mena&timeRange=7d&layers=conflicts%2Chotspots%2Csanctions%2Cweather%2Coutages%2Cnatural%2CiranAttacks" target="_blank" class="resume-link-wrapper">
+                    <div class="resume-item">
+                        <img src="worldmonitor.jpg" alt="World Monitor" class="resume-img">
+                        <div class="resume-content">
+                            <h4>World Monitor</h4>
+                            <p style="color: var(--text-light); margin-top: 5px;">Theo dõi và phân tích các vấn đề sự kiện quốc tế nổi bật.</p>
+                        </div>
+                    </div>
+                </a>
+            </section>
+
+            <section id="skills" class="page-section">
+                <div class="section-title">
+                    <h2>Kỹ năng học thuật</h2>
                 </div>
-            </a>
-        </div>
-        <!-- Project Sách Mắt Biếc -->
-        <div class="nonprofit-card">
-            <a href="https://docsach24.co/e-book/mat-biec-490.html?utm_source=chatgpt.com" target="_blank" class="nonprofit-link">
-                <img src="mat-biec.jpg" alt="Mắt Biếc">
-                <div class="nonprofit-content">
-                    <h4>Mắt Biếc</h4>
-                    <p class="nonprofit-org">
-                        Tác giả: Nguyễn Nhật Ánh
-                    </p>
-                    <p>
-                        Câu chuyện tình yêu đơn phương đầy day dứt giữa Ngạn và Hà Lan,
-                        tái hiện tuổi thơ và thanh xuân trong trẻo nơi làng quê Việt Nam.
-                    </p>
+                <div class="skill-group">
+                    <div class="skill-item">
+                        <div class="skill-info"><span>HTML & CSS Thuần (Flexbox, Grid)</span> <span>95%</span></div>
+                        <div class="bar"><div style="width: 95%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>C++ / C# / .NET</span> <span>85%</span></div>
+                        <div class="bar"><div style="width: 85%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>JavaScript & Python</span> <span>80%</span></div>
+                        <div class="bar"><div style="width: 80%;"></div></div>
+                    </div>
                 </div>
-            </a>
-        </div>
 
+                <div class="section-title" style="margin-top: 30px;">
+                    <h2>Ngôn ngữ & Kỹ năng mềm</h2>
+                </div>
+                <div class="soft-skills-grid">
+                    <div class="soft-skill-card"><i class="fa-solid fa-circle-check"></i> Tiếng Anh (Giao tiếp chuyên ngành)</div>
+                    <div class="soft-skill-card"><i class="fa-solid fa-circle-check"></i> Phân tích & Thiết kế hệ thống</div>
+                    <div class="soft-skill-card"><i class="fa-solid fa-circle-check"></i> Tư duy logic & Giải quyết vấn đề</div>
+                    <div class="soft-skill-card"><i class="fa-solid fa-circle-check"></i> Tự học & Nghiên cứu công nghệ</div>
+                </div>
+            </section>
+
+            <section id="portfolio" class="page-section">
+                <div class="section-title">
+                    <h2>Dự án nổi bật</h2>
+                </div>
+                <div class="portfolio-grid">
+                    <div class="portfolio-card">
+                        <div class="icon-box"><i class="fa-solid fa-globe"></i></div>
+                        <h3>Website Portfolio Cá Nhân</h3>
+                        <p class="tech-stack">HTML5 • CSS3 • Responsive Design</p>
+                        <p>Trang web cá nhân giới thiệu kỹ năng, học tập và các dự án đã thực hiện.</p>
+                        <a href="https://huynhcongduy2486.github.io/Programmer/" target="_blank" class="project-link">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Xem trực tiếp
+                        </a>
+                    </div>
+
+                    <div class="portfolio-card">
+                        <div class="icon-box"><i class="fa-solid fa-shield-dog"></i></div>
+                        <h3>Pet Vaccination Management (PetVax)</h3>
+                        <p class="tech-stack">System Design • SRS • Management</p>
+                        <p>Hệ thống yêu cầu kỹ thuật và quản lý lịch tiêm chủng, module hành chính cho thú cưng.</p>
+                    </div>
+
+                    <div class="portfolio-card">
+                        <div class="icon-box"><i class="fa-solid fa-store"></i></div>
+                        <h3>Website Cửa Hàng Bán Gấu Bông</h3>
+                        <p class="tech-stack">Frontend • E-Commerce • UI/UX</p>
+                        <p><strong>Mục tiêu dự án:</strong> Xây dựng trang thương mại điện tử chuyên cung cấp các sản phẩm gấu bông cao cấp, tích hợp giỏ hàng và tối ưu trải nghiệm mua sắm.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="contact" class="page-section">
+                <div class="section-title">
+                    <h2>Liên hệ</h2>
+                </div>
+                
+                <form action="https://formspree.io/f/xvzblqyl" method="POST" class="contact-form">
+                    <div class="form-row">
+                        <input type="text" name="name" placeholder="Tên của bạn" required>
+                        <input type="email" name="email" placeholder="Email của bạn" required>
+                        <textarea name="message" placeholder="Tin nhắn của bạn..." rows="4" required></textarea>
+                        <button type="submit" class="btn">Gửi tin nhắn</button>
+                    </div>
+                </form>
+
+                <div class="contact-grid" style="margin-top: 30px;">
+                    <div class="contact-card">
+                        <div class="icon-box"><i class="fas fa-envelope"></i></div>
+                        <div class="contact-info">
+                            <h3>Email</h3>
+                            <p>huynhcongduy2408@gmail.com</p>
+                            <a href="mailto:huynhcongduy2408@gmail.com">Send Email</a>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="icon-box"><i class="fas fa-phone"></i></div>
+                        <div class="contact-info">
+                            <h3>Phone</h3>
+                            <p>0704514772</p>
+                            <a href="tel:0704514772">Call Now</a>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="icon-box"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="contact-info">
+                            <h3>Location</h3>
+                            <p>Bình Thạnh, TP HCM</p>
+                            <a href="https://maps.google.com" target="_blank">View Map</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
     </div>
-</div>
-
-<section id="skills">
-  <h2>Technical Skills</h2>
-
-  <div class="skill">
-    <span>HTML</span>
-    <div class="bar"><div style="width:90%"></div></div>
-  </div>
-
-  <div class="skill">
-    <span>Javascript</span>
-    <div class="bar"><div style="width:85%"></div></div>
-  </div>
-
-  <div class="skill">
-    <span>Python</span>
-    <div class="bar"><div style="width:80%"></div></div>
-  </div>
-</section>
-
-<section class="projects" id="projects">
-  <h2 class="section-title">My Projects</h2>
-  <div class="project-grid">
-
-    <!-- Project 1 -->
-    <div class="project-card">
-      <div class="project-icon">🧮</div>
-      <h3>Smart Calculator</h3>
-      <p>
-        Máy tính có lịch sử phép tính với giao diện hiện đại và chất lượng.
-      </p>
-
-      <div class="tech">
-       Python • Javascript • C++
-      </div>
-
-    
-    </div>
-
-    <!-- Project 2 -->
-    <div class="project-card">
-      <div class="project-icon">🎓</div>
-      <h3>Quiz App C++</h3>
-      <p>
-        Ứng dụng tạo đề toán tự động với độ khó tăng theo số câu đúng.
-      </p>
-
-      <div class="tech">
-        C++ • OOP • Random Logic
-      </div>
-    </div>
-
-    <!-- Project 3 -->
-    <div class="project-card">
-      <div class="project-icon">📚</div>
-      <h3>Website Giới thiệu Sách</h3>
-      <p>
-        Trang giới thiệu sách với thiết kế hiện đại và responsive trên mọi thiết bị.
-      </p>
-
-      <div class="tech">
-       Python • Javascript • C++
-      </div>
-    </div>
-  </section>
-
-<section class="projects" id="passions" style="padding-top: 60px;">
-  <h2 class="section-title" style="text-align: center;">🌟 Đam mê & Góc nhìn</h2>
-  
-  <div class="project-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; max-width: 1200px; margin: 0 auto;">
-
-    <div class="project-card">
-      <div class="project-icon">🧠</div>
-      <h3>Thuật toán & .NET</h3>
-      <p>Yêu thích giải quyết bài toán hệ thống bằng C#, C++ và kiến trúc .NET.</p>
-      <div class="tech">C# • C++ • .NET</div>
-    </div>
-
-    <div class="project-card">
-      <div class="project-icon">⚖️</div>
-      <h3>Luật & Triết học</h3>
-      <p>Nghiên cứu khung pháp lý Việt Nam và tư duy triết học để áp dụng vào công nghệ.</p>
-      <div class="tech">Legal IT • Ethics</div>
-    </div>
-
-    <div class="project-card">
-      <div class="project-icon">✨</div>
-      <h3>AI Art & Visuals</h3>
-      <p>Khám phá sức mạnh Generative AI, chú trọng ánh sáng điện ảnh và bố cục 8K UHD.</p>
-      <div class="tech">Prompting • 8K UHD</div>
-    </div>
-
-  </div>
-</section>
-  </div>
-
-</section>
-
-<section id="contact" class="contact-section">
-
-  <h2>Contact</h2>
-
-  <form action="https://formspree.io/f/xvzblqyl" method="POST" class="contact-form">
-
-    <div class="form-row">
-      <input type="text" name="name" placeholder="Tên" required>
-      <input type="email" name="email" placeholder="Email của bạn" required>
-      <input type="message" name="message" placeholder="Tin nhắn của bạn..." required>
-      <button type="submit">Send</button>
-    </div>
-
-  </form>
-
-</section>
-
-<!-- Email -->
-    <div class="contact-card">
-      <div class="icon-box">
-        <i class="fas fa-envelope"></i>
-      </div>
-      <div class="contact-info">
-        <h3>Email</h3>
-        <p>huynhcongduy2408@gmail.com</p>
-        <a href="mailto:huynhcongduy2408@gmail.com">Send Email</a>
-      </div>
-    </div>
-
-    <!-- Phone -->
-    <div class="contact-card">
-      <div class="icon-box">
-        <i class="fas fa-phone"></i>
-      </div>
-      <div class="contact-info">
-        <h3>Phone</h3>
-        <p>0704514772</p>
-        <a href="tel:0704514772">Call Now</a>
-      </div>
-    </div>
-
-    <!-- Location -->
-    <div class="contact-card">
-      <div class="icon-box">
-        <i class="fas fa-map-marker-alt"></i>
-      </div>
-      <div class="contact-info">
-        <h3>Location</h3>
-        <p>Bình Thạnh, TP HCM</p>
-        <a href="https://maps.google.com" target="_blank">View Map</a>
-      </div>
-    </div>
-
-  </div>
-
-  <!-- Follow Me -->
-  <h2 class="follow-title">Follow Me</h2>
-
-  <div class="social-container">
-
-    <a href="https://www.tiktok.com/@_bo.oggy08_?_r=1&_t=ZS-94YAoDM5P2O" target="_blank" class="social-btn">
-      <i class="fab fa-tiktok"></i> TikTok
-    </a>
-
-    <a href="https://github.com/" target="_blank" class="social-btn">
-      <i class="fab fa-github"></i> GitHub
-    </a>
-
-    <a href="https://www.facebook.com/share/1Gyya8g9bx/" target="_blank" class="social-btn">
-      <i class="fab fa-facebook"></i> Facebook
-    </a>
-
-    <a href="https://www.instagram.com/duyhc_08" target="_blank" class="social-btn">
-      <i class="fab fa-instagram"></i> Instagram
-    </a>
-
-  </div>
-<!-- Thanh Toán -->
-<div style="padding:60px 20px;text-align:center">
-    
-  <h2 class="follow-title">Support Me</h2>
-    
-  <div style="max-width:480px;margin:0 auto">
- 
-    <!-- Timer -->
-    <div style="display:flex;align-items:center;justify-content:space-between;background:rgba(255,255,255,0.08);border:1.5px solid rgba(255,255,255,0.25);border-radius:14px;padding:14px 20px;margin-bottom:24px">
-      <span style="font-family:'Poppins',sans-serif;font-size:14px;color:rgba(255,255,255,0.7)">Phiên thanh toán hết hạn sau</span>
-      <span id="payTimer" style="font-family:'Poppins',sans-serif;font-size:26px;font-weight:700;color:#ff4d4d;letter-spacing:2px">15:00</span>
-    </div>
- 
-    <p style="font-family:'Poppins',sans-serif;font-size:14px;color:rgba(255,255,255,0.6);margin-bottom:16px">Chọn ngân hàng để xem mã QR</p>
- 
-    <!-- Grid nút ngân hàng -->
-<div style="display:grid;grid-template-columns:repeat(2,1fr);gap:14px">
-
-  <button id="btn-mb" style="background:rgba(255,255,255,0.1);border:2px solid rgba(255,255,255,0.35);border-radius:16px;padding:16px 12px;cursor:pointer;display:flex;align-items:center;gap:12px;font-family:'Poppins',sans-serif;transition:all 0.2s">
-    <img src="logo-mb.jpg" style="width:40px;height:40px;object-fit:contain;border-radius:8px">
-    <span style="font-size:14px;font-weight:700;color:#0033a0">MB Bank</span>
-  </button>
-
-  <button id="btn-vcb" style="background:rgba(255,255,255,0.1);border:2px solid rgba(255,255,255,0.35);border-radius:16px;padding:16px 12px;cursor:pointer;display:flex;align-items:center;gap:12px;font-family:'Poppins',sans-serif;transition:all 0.2s">
-    <img src="logo-vcb.jpg" style="width:40px;height:40px;object-fit:contain;border-radius:8px">
-    <span style="font-size:14px;font-weight:700;color:#007b40">VCB</span>
-  </button>
-
-  <button id="btn-bidv" style="background:rgba(255,255,255,0.1);border:2px solid rgba(255,255,255,0.35);border-radius:16px;padding:16px 12px;cursor:pointer;display:flex;align-items:center;gap:12px;font-family:'Poppins',sans-serif;transition:all 0.2s">
-    <img src="logo-bidv.jpg" style="width:40px;height:40px;object-fit:contain;border-radius:8px">
-    <span style="font-size:14px;font-weight:700;color:#1565c0">BIDV</span>
-  </button>
-
-  <button id="btn-momo" style="background:rgba(255,255,255,0.1);border:2px solid rgba(255,255,255,0.35);border-radius:16px;padding:16px 12px;cursor:pointer;display:flex;align-items:center;gap:12px;font-family:'Poppins',sans-serif;transition:all 0.2s">
-    <img src="logo-momo.jpg" style="width:40px;height:40px;object-fit:contain;border-radius:8px">
-    <span style="font-size:14px;font-weight:700;color:#a50064">MoMo</span>
-  </button>
-
-</div>
-  </div>
-</div>
-<!-- pop qr -->
-<div id="qrOverlay" style="display:none;position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.8);z-index:99999;align-items:center;justify-content:center;padding:20px">
-  <div id="qrBox" style="background:#fff;border-radius:20px;padding:28px 22px;max-width:340px;width:100%;text-align:center;position:relative;box-shadow:0 20px 60px rgba(0,0,0,0.5)">
- 
-    <button id="btnCloseQR" style="position:absolute;top:10px;right:14px;background:none;border:none;font-size:26px;cursor:pointer;color:#999;line-height:1;padding:0">&times;</button>
- 
-    <div id="popupBankName" style="font-family:'Poppins',sans-serif;font-size:17px;font-weight:700;color:#111;margin-bottom:14px"></div>
- 
-    <img id="popupQRImg" src="qr-momo.jpg" alt="QR" style="width:230px;height:230px;object-fit:contain;border-radius:12px;display:block;margin:0 auto 16px">
-    <div id="popupQRNoImg" style="display:none;width:230px;height:100px;margin:0 auto 16px;background:#f5f5f5;border-radius:12px;align-items:center;justify-content:center;font-size:13px;color:#aaa;font-family:'Poppins',sans-serif">
-    
-    </div>
- 
-    <table style="width:100%;font-family:'Poppins',sans-serif;font-size:13px;border-collapse:collapse;text-align:left">
-      <tr>
-        <td style="color:#999;padding:6px 0;width:45%">Chủ tài khoản</td>
-        <td style="font-weight:600;color:#222;padding:6px 0" id="popupOwner"></td>
-      </tr>
-      <tr>
-        <td style="color:#999;padding:6px 0;border-top:1px solid #f0f0f0">Số tài khoản</td>
-        <td style="font-weight:700;color:#1565c0;padding:6px 0;border-top:1px solid #f0f0f0;font-size:15px" id="popupAcc"></td>
-      </tr>
-      <tr>
-        <td style="color:#999;padding:6px 0;border-top:1px solid #f0f0f0">Ngân hàng</td>
-        <td style="font-weight:600;color:#333;padding:6px 0;border-top:1px solid #f0f0f0;font-size:11px" id="popupBankFull"></td>
-      </tr>
-    </table>
- 
-    <p style="font-family:'Poppins',sans-serif;font-size:11px;color:#bbb;margin-top:14px;margin-bottom:0">
-      Quét mã để chuyển khoản • Nội dung: <strong style="color:#555">TANGHCD</strong>
-    </p>
-    <div style="display:flex;gap:10px;margin-top:15px">
-
-  <!-- Lưu tài khoản -->
-  <button onclick="copyAccount()" 
-    style="flex:1;padding:12px;border:none;border-radius:10px;background:#eee;font-weight:600;cursor:pointer">
-    Lưu tài khoản
-  </button>
-
-  <!-- Chuyển khoản -->
-  <button onclick="transfer()" 
-    style="flex:1;padding:12px;border:none;border-radius:10px;background:#4CAF50;color:#fff;font-weight:600;cursor:pointer">
-    Chuyển khoản
-  </button>
-
-</div>
-  </div>
-</div>
-
-    
-</section>
-</section>
-
-<footer>
-  © 2026 Huỳnh Công Duy <br>
-  Email: huynhcongduy2408@gmail.com <br>
-  Hotline: 0704514772 <br>
-  Địa chỉ: Bình Thạnh, TP HCM
-</footer>
-<script>
-function showQR(bankName, acc, owner, bankFull, qrFile) {
-  const overlay = document.getElementById("qrOverlay");
-  const img = document.getElementById("popupQRImg");
-  const noImg = document.getElementById("popupQRNoImg");
-
-  document.getElementById("popupBankName").textContent = bankName;
-  document.getElementById("popupOwner").textContent = owner;
-  document.getElementById("popupAcc").textContent = acc;
-  document.getElementById("popupBankFull").textContent = bankFull;
-
-  if (qrFile && qrFile !== "") {
-    img.src = "./" + qrFile;
-    img.style.display = "block";
-    noImg.style.display = "none";
-  } else {
-    img.style.display = "none";
-    noImg.style.display = "flex";
-  }
-
-  overlay.style.display = "flex";
-  document.body.style.overflow = "hidden";
-}
-
-function closeQR() {
-  document.getElementById("qrOverlay").style.display = "none";
-  document.body.style.overflow = "";
-}
-// ===== CHUYỂN KHOẢN =====
-function transfer() {
-  const bank = document.getElementById("popupBankFull").textContent;
-  if (bank.includes("MoMo")) {
-    window.open("https://nhantien.momo.vn/0704514772", "_blank");
-  } else if (bank.includes("Quân đội")) {
-    window.open("https://online.mbbank.com.vn/", "_blank");
-  } else if (bank.includes("Ngoại Thương")) {
-    window.open("https://vcbdigibank.vietcombank.com.vn/", "_blank");
-  } else if (bank.includes("Đầu tư")) {
-    window.open("https://smartbanking.bidv.com.vn/", "_blank");
-  }
-}
- 
-// ===== LƯU TÀI KHOẢN =====
-function copyAccount() {
-  const acc = document.getElementById("popupAcc").textContent;
-  navigator.clipboard.writeText(acc).then(() => {
-    alert("Đã sao chép số tài khoản: " + acc);
-  }).catch(() => {
-    prompt("Sao chép số tài khoản:", acc);
-  });
-}
-window.onload = function() {
-
-  const mb = document.getElementById("btn-mb");
-  const vcb = document.getElementById("btn-vcb");
-  const bidv = document.getElementById("btn-bidv");
-  const momo = document.getElementById("btn-momo");
-
-  if (mb) {
-    mb.onclick = () => showQR("MB Bank","0704514772","HUYNH CONG DUY","Ngân hàng TMCP Quân đội","qr-mb.jpg");
-  }
-
-  if (vcb) {
-    vcb.onclick = () => showQR("Vietcombank","1053201984","HUYNH CONG DUY","Ngân hàng TMCP Ngoại Thương Việt Nam","qr-vcb.jpg");
-  }
-
-  if (bidv) {
-    bidv.onclick = () => showQR("BIDV","6612909907","HUYNH CONG DUY","Ngân hàng TMCP Đầu tư & Phát triển Việt Nam","qr-bidv.jpg");
-  }
-
-  if (momo) {
-    momo.onclick = () => showQR("MoMo","0704514772","HUYNH CONG DUY","Ví điện tử MoMo","qr-momo.jpg");
-  }
-
-  // đóng popup
-  document.getElementById("btnCloseQR").onclick = closeQR;
-
-  document.getElementById("qrOverlay").onclick = function(e) {
-    if (e.target === this) closeQR();
-  };
-
-  document.addEventListener("keydown", function(e) {
-    if (e.key === "Escape") closeQR();
-  });
-
-  // TIMER
-  let totalSecs = 15 * 60;
-  const timerEl = document.getElementById("payTimer");
-
-  setInterval(function() {
-    totalSecs--;
-    if (totalSecs <= 0) {
-      timerEl.textContent = "Hết giờ";
-      return;
-    }
-    let m = Math.floor(totalSecs / 60).toString().padStart(2,"0");
-    let s = (totalSecs % 60).toString().padStart(2,"0");
-    timerEl.textContent = m + ":" + s;
-  }, 1000);
-};
-</script>
-
 </body>
 </html>

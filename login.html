@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng nhập | Admin Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            /* Hiệu ứng thuần CSS3: Phủ lớp tối mờ kết hợp hình nền (thay 'your-background.jpg' bằng tên ảnh của bạn) */
+            background: linear-gradient(rgba(4, 11, 20, 0.75), rgba(4, 11, 20, 0.75)), url('anhuth.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+        .login-card {
+            background: var(--white);
+            padding: 40px;
+            border-radius: var(--border-radius);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            width: 100%;
+            max-width: 400px;
+            text-align: center;
+        }
+        .login-card h2 {
+            margin-bottom: 25px;
+            color: #050d18;
+        }
+        .login-card input {
+            width: 100%;
+            padding: 12px 15px;
+            margin-bottom: 15px;
+            border: 1px solid #cbd5e1;
+            border-radius: var(--border-radius);
+            outline: none;
+            font-size: 0.95rem;
+        }
+        .login-card input:focus {
+            border-color: var(--primary-color);
+        }
+        .login-card button {
+            width: 100%;
+            padding: 12px;
+            background: var(--primary-color);
+            color: var(--white);
+            border: none;
+            border-radius: var(--border-radius);
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .login-card button:hover {
+            background: #0d7db3;
+        }
+        .back-home {
+            display: inline-block;
+            margin-top: 15px;
+            font-size: 0.85rem;
+            color: var(--text-light);
+        }
+        .back-home:hover {
+            color: var(--primary-color);
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="login-card">
+        <h2>Đăng Nhập Quản Trị</h2>
+        <form onsubmit="handleLogin(event)">
+            <input type="text" id="username" placeholder="Tên đăng nhập (admin)" required>
+            <input type="password" id="password" placeholder="Mật khẩu (123456)" required>
+            <button type="submit">Đăng nhập</button>
+        </form>
+        <a href="index.html" class="back-home"><i class="fa-solid fa-arrow-left"></i> Quay lại trang chủ</a>
+    </div>
+
+    <script>
+        function handleLogin(e) {
+            e.preventDefault();
+            const user = document.getElementById('username').value;
+            const pass = document.getElementById('password').value;
+            
+            if(user === 'admin' && pass === '123456') {
+                alert('Đăng nhập thành công!');
+                window.location.href = 'admin.html';
+            } else {
+                alert('Sai tài khoản hoặc mật khẩu! (Dùng: admin / 123456)');
+            }
+        }
+    </script>
+</body>
+</html>
